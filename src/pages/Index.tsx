@@ -1,19 +1,5 @@
-// Update this page (the content is just a fallback if you fail to update the page)
-
-import { MadeWithDyad } from "@/components/made-with-dyad";
-
-const Index = () => {
-  return (
-    <div className="min-h-screen flex items-center justify-center bg-gray-100">
-      <div className="text-center">
-        <h1 className="text-4xl font-bold mb-4">Welcome to Your Blank App</h1>
-        <p className="text-xl text-gray-600">
-          Start building your amazing project here!
-        </p>
-      </div>
-      <MadeWithDyad />
-    </div>
-  );
-};
-
+import { useNavigate } from "react-router-dom";
+import { ArrowRight, Command, Sparkles } from "lucide-react";
+import { Orb } from "@/components/solv";
+const Index = () => { const navigate=useNavigate(); return <main className="welcome"><div className="welcome-top"><span className="brand"><Orb small/><span>SOLV</span></span><span className="version"><span/> YOUR THINKING PARTNER</span></div><section className="welcome-center"><div className="orb-stage"><span className="orb-ring ring-one"/><span className="orb-ring ring-two"/><Orb/></div><div className="welcome-copy"><div className="eyebrow"><Sparkles size={14}/> A little more clarity, instantly</div><h1>Ask anything.<br/><em>Solve everything.</em></h1><p>One thoughtful answer away from your next step.</p><button className="primary-button" onClick={()=>navigate("/chat")}>Get started <ArrowRight size={17}/></button><div className="welcome-foot"><Command size={13}/> Your universal AI agent</div></div></section><footer className="welcome-footer"><span>THOUGHTFUL BY DESIGN</span><span>TEXT · VOICE · IMAGE · ANYTHING</span></footer></main>; };
 export default Index;
